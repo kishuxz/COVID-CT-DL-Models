@@ -1,0 +1,53 @@
+# Dataset files (too large for GitHub)
+dataset/
+preprocessed_covid19_data/
+COVID-19_Lung_CT_Scans_unzip/
+*.zip
+
+# Model files (large)
+*.h5
+*.hdf5
+xray.h5
+my_model2.hdf5
+covid_resnet50.h5
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Training checkpoints
+training_checkpoints/
+*.ckpt
+
+# Generated images
+image_at_epoch_*.png
+
+# Kaggle
+.kaggle/
